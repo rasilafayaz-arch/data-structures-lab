@@ -2,7 +2,7 @@
 
 # Data Structures Lab
 
-**40 clean, well-tested C implementations of core data structures and algorithms**
+**Data Structures and Algorithms lab exercises done as part of the 3rd semester lab, Department of Computer Science and Engineering, IUST**
 
 ![Language](https://img.shields.io/badge/language-C11-00599C?logo=c&logoColor=white)
 ![Programs](https://img.shields.io/badge/programs-40-success)
